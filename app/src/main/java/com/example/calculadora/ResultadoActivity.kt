@@ -9,7 +9,7 @@ class ResultadoActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_resultado)
-
+        //Resultado
         val Resultado = findViewById<EditText>(R.id.Resultado)
 
         val valor = intent.getDoubleExtra("resultado", 0.0)

@@ -4,7 +4,8 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:gravity="center"
-    android:padding="20dp">
+    android:padding="20dp"
+    >
 
     <EditText
         android:id="@+id/Resultado"
@@ -12,6 +13,7 @@
         android:layout_height="wrap_content"
         android:hint="Resultado"
         android:textSize="24sp"
-        android:enabled="false" />
+        android:enabled="false"
+        />
 
 </LinearLayout>

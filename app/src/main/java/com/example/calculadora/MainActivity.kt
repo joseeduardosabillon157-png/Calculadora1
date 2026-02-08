@@ -22,10 +22,10 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-
+        //Cajas de Comentario
         val numero1 = findViewById<EditText>(R.id.CAJA1)
         val numero2 = findViewById<EditText>(R.id.CAJA2)
-
+        //Botones de Multiplicacion
         val botonSumar = findViewById<Button>(R.id.BtnSum)
         val botonRestar = findViewById<Button>(R.id.BtnRest)
         val botonMultiplicar = findViewById<Button>(R.id.BtnMult)
