@@ -56,10 +56,8 @@
         android:layout_height="44dp"
         android:layout_marginStart="5dp"
         android:layout_marginTop="24dp"
-        android:layout_marginBottom="24dp"
         android:ems="10"
         android:inputType="text"
-        app:layout_constraintBottom_toTopOf="@+id/Resultado"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView2" />
@@ -69,21 +67,19 @@
         android:layout_width="405dp"
         android:layout_height="60dp"
         android:layout_marginStart="3dp"
-        android:layout_marginTop="44dp"
         android:layout_marginEnd="3dp"
         android:text="SUMA"
         app:layout_constraintBottom_toTopOf="@+id/BtnRest"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/Resultado" />
+        app:layout_constraintTop_toBottomOf="@+id/CAJA2" />
 
     <Button
         android:id="@+id/BtnRest"
         android:layout_width="398dp"
         android:layout_height="56dp"
         android:layout_marginStart="7dp"
-        android:layout_marginTop="8dp"
         android:layout_marginEnd="6dp"
         android:layout_marginBottom="8dp"
         android:text="RESTA"
@@ -98,9 +94,7 @@
         android:layout_width="398dp"
         android:layout_height="56dp"
         android:layout_marginStart="7dp"
-        android:layout_marginTop="8dp"
         android:layout_marginEnd="6dp"
-        android:layout_marginBottom="8dp"
         android:text="MULTIPLICACION"
         app:layout_constraintBottom_toTopOf="@+id/BtnDiv"
         app:layout_constraintEnd_toEndOf="parent"
@@ -112,9 +106,8 @@
         android:id="@+id/BtnDiv"
         android:layout_width="405dp"
         android:layout_height="56dp"
-        android:layout_marginTop="8dp"
         android:layout_marginEnd="6dp"
-        android:layout_marginBottom="40dp"
+        android:layout_marginBottom="70dp"
         android:text="DIVICION"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -122,14 +115,4 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/BtnMult" />
 
-    <TextView
-        android:id="@+id/Resultado"
-        android:layout_width="406dp"
-        android:layout_height="44dp"
-        android:layout_marginStart="2dp"
-        android:layout_marginTop="24dp"
-        android:layout_marginEnd="3dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/CAJA2" />
 </androidx.constraintlayout.widget.ConstraintLayout>
