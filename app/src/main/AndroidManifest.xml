@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Calculadora">
 
-        <!-- Activity del resultado.. -->
+        <!-- Activity del resultado._-->
         <activity android:name=".ResultadoActivity" />
 
         <!-- Activity principal -->

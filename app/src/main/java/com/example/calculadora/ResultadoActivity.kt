@@ -11,7 +11,7 @@ class ResultadoActivity : AppCompatActivity() {
         setContentView(R.layout.activity_resultado)
         //Resultado
         val Resultado = findViewById<EditText>(R.id.Resultado)
-
+        //Resultado
         val valor = intent.getDoubleExtra("resultado", 0.0)
 
         Resultado.setText(valor.toString())

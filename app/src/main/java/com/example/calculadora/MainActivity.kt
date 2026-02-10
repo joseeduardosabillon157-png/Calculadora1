@@ -25,7 +25,7 @@ class MainActivity : AppCompatActivity() {
         //Cajas de Comentario
         val numero1 = findViewById<EditText>(R.id.CAJA1)
         val numero2 = findViewById<EditText>(R.id.CAJA2)
-        //Botones de Multiplicacion
+        //Botones de Multiplicacion; Divicion; Suma y Resta
         val botonSumar = findViewById<Button>(R.id.BtnSum)
         val botonRestar = findViewById<Button>(R.id.BtnRest)
         val botonMultiplicar = findViewById<Button>(R.id.BtnMult)
